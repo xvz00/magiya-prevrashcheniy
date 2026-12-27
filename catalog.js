@@ -1,141 +1,305 @@
-
+// Каталог Магия превращений. Имена из архива обложек пользователя.
+// Не меняйте id набора при обновлении. Для добавления инструкции заполните steps путями к изображениям.
 window.KITS = [
-  { id: "mini-eda", name: "Мини еда", category: "Еда и десерты", emoji: "🍜", steps: [] },
-  { id: "yunyy-konditer-32", name: "Юный кондитер 32", category: "Еда и десерты", emoji: "🧁", steps: [] },
-  { id: "napitki", name: "Напитки", category: "Еда и десерты", emoji: "🥤", steps: [] },
-  { id: "lanch-boks", name: "Ланч-бокс", category: "Еда и десерты", emoji: "🍱", steps: [] },
-  { id: "tsvetochnyy-elf", name: "Цветочный эльф", category: "Волшебство", emoji: "🧚", steps: [] },
-  { id: "charodeyka-raduga", name: "Чародейка Радуга", category: "Волшебство", emoji: "🌈", steps: [] },
-  { id: "frukty-v-souse", name: "Фрукты в соусе", category: "Еда и десерты", emoji: "🍓", steps: [] },
-  { id: "lavka-sladkogo-lda", name: "Лавка сладкого льда", category: "Еда и десерты", emoji: "🍧", steps: [] },
-  { id: "fudkort-na-kolesah", name: "Фудкорт на колесах", category: "Еда и десерты", emoji: "🚚", steps: [] },
-  { id: "charodeyka-svetlyachok", name: "Чародейка Светлячок", category: "Волшебство", emoji: "✨", steps: [] },
-  { id: "charodeyka-12-kolb", name: "Чародейка 12 колб", category: "Волшебство", emoji: "🧪", steps: [] },
-  { id: "charodeyka-15-kolb-domik", name: "Чародейка 15 колб + домик", category: "Волшебство", emoji: "🏠", steps: [] },
-  { id: "skvish-seryy-kot", name: "Сквиш Серый кот", category: "Другие наборы", emoji: "🐈", steps: [] },
-  { id: "okeanarium", name: "Океанариум", category: "Другие наборы", emoji: "🐠", steps: [] },
-  { id: "piknik", name: "Пикник", category: "Другие наборы", emoji: "🧺", steps: [] },
-
   {
-    id: "moya-lapshichnaya",
-    name: "Моя лапшичная",
-    category: "Еда и десерты",
-    emoji: "🍜",
-    steps: ["instructions/001_лапшичная.png"],
-    videoEmbed: "https://rutube.ru/play/embed/09a2b0134bd8b6e47d029d71ac816653/?p=53OGTNbG6UEDUFVNwR_6lA"
+    "id": "aziatskiy-stridfud",
+    "name": "Азиатский стридфуд",
+    "category": "Уличные лавки",
+    "cover": "images/covers/aziatskiy-stridfud.webp",
+    "steps": []
   },
   {
-    id: "yogurtovye-deserty",
-    name: "Йогуртовые десерты",
-    category: "Еда и десерты",
-    emoji: "🍨",
-    steps: ["instructions/002_Йогуртовые десерты.png"],
-    videoEmbed: "https://rutube.ru/play/embed/3d42ecc3ae8a775214dd5205fb049c56/?p=cW1VQ9IkgLebnRCEM-A5Og"
+    "id": "alhimiya-aromatov",
+    "name": "Алхимия ароматов",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/alhimiya-aromatov.webp",
+    "steps": []
   },
   {
-    id: "zakuski-na-shpazhkakh",
-    name: "Закуски на шпажках",
-    category: "Еда и десерты",
-    emoji: "🍡",
-    steps: [
-      "instructions/003_закуски на шпажках_01.png",
-      "instructions/003_закуски на шпажках_02.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/ddab63e573a7ba9a8b62eb44151979bd/?p=SfnOatE2LEfLkkPllQtovA"
+    "id": "babl-ti-i-kokteyli",
+    "name": "Бабл-ти и коктейли",
+    "category": "Еда и десерты",
+    "cover": "images/covers/babl-ti-i-kokteyli.webp",
+    "steps": []
   },
   {
-    id: "napitki-bambuk",
-    name: "Напитки — бамбуковый стаканчик",
-    category: "Еда и десерты",
-    emoji: "🥤",
-    steps: [
-      "instructions/004_напитки бамбуковый стаканчик_01.png",
-      "instructions/004_напитки бамбуковый стаканчик_02.png",
-      "instructions/004_напитки бамбуковый стаканчик_03.png",
-      "instructions/004_напитки бамбуковый стаканчик_04.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/28c58783e38cb8f11d0f2e8bc773715d/?p=mM3wYlmt_jqfv87N1EIN1w"
+    "id": "batat-s-nachinkami",
+    "name": "Батат с начинками",
+    "category": "Уличные лавки",
+    "cover": "images/covers/batat-s-nachinkami.webp",
+    "steps": []
   },
   {
-    id: "zheleynye-pudingi",
-    name: "Желейные пудинги",
-    category: "Еда и десерты",
-    emoji: "🍮",
-    steps: [
-      "instructions/005_желейные пудинги_01.png",
-      "instructions/005_желейные пудинги_02.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/7bfa453188f47d38f14b651a052c6fdb/?p=GJP1f7TOd69g1GZY5U4nnQ"
+    "id": "blyuda-ot-shefa",
+    "name": "Блюда от шефа",
+    "category": "Уличные лавки",
+    "cover": "images/covers/blyuda-ot-shefa.webp",
+    "steps": []
   },
   {
-    id: "sladkiy-batat",
-    name: "Сладкий батат",
-    category: "Еда и десерты",
-    emoji: "🍠",
-    steps: [
-      "instructions/006_сладкий батат_01.png",
-      "instructions/006_сладкий батат_02.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/0e365add740a4822f276281bbc259209/?p=j9Ehx3RzBykoEE33vIYlPQ"
+    "id": "bolshaya-laboratoriya-zelevareniya",
+    "name": "Большая лаборатория зельеварения",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/bolshaya-laboratoriya-zelevareniya.webp",
+    "steps": []
   },
   {
-    id: "fruktovyy-led",
-    name: "Фруктовый лед",
-    category: "Еда и десерты",
-    emoji: "🍧",
-    steps: [
-      "instructions/007_фруктовый лед_01.png",
-      "instructions/007_фруктовый лед_02.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/051c0181202a6b84629585fb33688603/?p=I9qi9wA8qHhLCX3dasgspA"
+    "id": "vafelnoe-kafe",
+    "name": "Вафельное кафе",
+    "category": "Еда и десерты",
+    "cover": "images/covers/vafelnoe-kafe.webp",
+    "steps": []
   },
   {
-    id: "charodeyka-tsvetochnaya-magiya",
-    name: "Чародейка. Цветочная магия",
-    category: "Волшебство",
-    emoji: "🌸",
-    steps: [
-      "instructions/008_чародейка Цветочная магия_01.png",
-      "instructions/008_чародейка Цветочная магия_02.png",
-      "instructions/008_чародейка Цветочная магия_03.png",
-      "instructions/008_чародейка Цветочная магия_04.png",
-      "instructions/008_чародейка Цветочная магия_05.png",
-      "instructions/008_чародейка Цветочная магия_06.png",
-      "instructions/008_чародейка Цветочная магия_07.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/c78f0506cbcf4fe9c1edc8062d0033f4/?p=QiB3EWuyU6SfWRjrQqybIw"
+    "id": "goncharnaya-masterskaya",
+    "name": "Гончарная мастерская",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/goncharnaya-masterskaya.webp",
+    "steps": []
   },
   {
-    id: "ledyanoy-fudkort",
-    name: "Ледяной фудкорт",
-    category: "Еда и десерты",
-    emoji: "🍦",
-    steps: [
-      "instructions/009_ледяной фудкорт_01.png",
-      "instructions/009_ледяной фудкорт_02.png",
-      "instructions/009_ледяной фудкорт_03.png"
-    ]
+    "id": "zheleynye-pudingi",
+    "name": "Желейные пудинги",
+    "category": "Еда и десерты",
+    "cover": "images/covers/zheleynye-pudingi.webp",
+    "steps": []
   },
   {
-    id: "bentolanch",
-    name: "Бентоланч",
-    category: "Еда и десерты",
-    emoji: "🍱",
-    steps: [
-      "instructions/010_бентоланч_01.png",
-      "instructions/010_бентоланч_02.png",
-      "instructions/010_бентоланч_03.png"
-    ]
+    "id": "zakuski-na-shpazhkah",
+    "name": "Закуски на шпажках",
+    "category": "Уличные лавки",
+    "cover": "images/covers/zakuski-na-shpazhkah.webp",
+    "steps": []
   },
   {
-    id: "raspisnye-vazy-vostoka",
-    name: "Расписные вазы Востока",
-    category: "Другие наборы",
-    emoji: "🏺",
-    steps: [
-      "instructions/011_расписные вазы востока_01.png",
-      "instructions/011_расписные вазы востока_02.png"
-    ],
-    videoEmbed: "https://rutube.ru/play/embed/ac181eaf8d55db87cb4e3cdf70747f03/?p=fH1A54reVb0LmgV_A0b7HQ"
+    "id": "zelya-talismany",
+    "name": "Зелья-талисманы",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/zelya-talismany.webp",
+    "steps": []
+  },
+  {
+    "id": "yogurtovye-deserty",
+    "name": "Йогуртовые десерты",
+    "category": "Еда и десерты",
+    "cover": "images/covers/yogurtovye-deserty.webp",
+    "steps": []
+  },
+  {
+    "id": "laboratoriya-raduzhnyh-chudes",
+    "name": "Лаборатория радужных чудес",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/laboratoriya-raduzhnyh-chudes.webp",
+    "steps": []
+  },
+  {
+    "id": "lakomstva-v-sladkom-souse",
+    "name": "Лакомства в сладком соусе",
+    "category": "Еда и десерты",
+    "cover": "images/covers/lakomstva-v-sladkom-souse.webp",
+    "steps": []
+  },
+  {
+    "id": "lanchboksy",
+    "name": "Ланчбоксы",
+    "category": "Еда и десерты",
+    "cover": "images/covers/lanchboksy.webp",
+    "steps": []
+  },
+  {
+    "id": "lesnye-chudiki",
+    "name": "Лесные чудики",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/lesnye-chudiki.webp",
+    "steps": []
+  },
+  {
+    "id": "magicheskaya-lavka",
+    "name": "Магическая лавка",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/magicheskaya-lavka.webp",
+    "steps": []
+  },
+  {
+    "id": "magiya-prirody",
+    "name": "Магия природы",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/magiya-prirody.webp",
+    "steps": []
+  },
+  {
+    "id": "moya-lapshichnaya",
+    "name": "Моя лапшичная",
+    "category": "Еда и десерты",
+    "cover": "images/covers/moya-lapshichnaya.webp",
+    "steps": []
+  },
+  {
+    "id": "pervaya-teplitsa",
+    "name": "Моя первая теплица",
+    "category": "Природа и чудеса",
+    "cover": "images/covers/pervaya-teplitsa.webp",
+    "steps": []
+  },
+  {
+    "id": "myasnye-obedy",
+    "name": "Мясные обеды",
+    "category": "Уличные лавки",
+    "cover": "images/covers/myasnye-obedy.webp",
+    "steps": []
+  },
+  {
+    "id": "okeanarium",
+    "name": "Океанариум",
+    "category": "Природа и чудеса",
+    "cover": "images/covers/okeanarium.webp",
+    "steps": []
+  },
+  {
+    "id": "omlety-s-nachinkami",
+    "name": "Омлеты с начинками",
+    "category": "Уличные лавки",
+    "cover": "images/covers/omlety-s-nachinkami.webp",
+    "steps": []
+  },
+  {
+    "id": "ostrovok-assorti",
+    "name": "Островок Ассорти",
+    "category": "Игровые миры",
+    "cover": "images/covers/ostrovok-assorti.webp",
+    "steps": []
+  },
+  {
+    "id": "palatochnyy-lager",
+    "name": "Палаточный лагерь",
+    "category": "Игровые миры",
+    "cover": "images/covers/palatochnyy-lager.webp",
+    "steps": []
+  },
+  {
+    "id": "piknik-pod-zvezdami",
+    "name": "Пикник под звездами",
+    "category": "Игровые миры",
+    "cover": "images/covers/piknik-pod-zvezdami.webp",
+    "steps": []
+  },
+  {
+    "id": "pohodnaya-kuhnya",
+    "name": "Походная кухня",
+    "category": "Уличные лавки",
+    "cover": "images/covers/pohodnaya-kuhnya.webp",
+    "steps": []
+  },
+  {
+    "id": "puhlye-zveryata",
+    "name": "Пухлые зверята",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/puhlye-zveryata.webp",
+    "steps": []
+  },
+  {
+    "id": "raspisnye-vazy-vostoka",
+    "name": "Расписные вазы востока",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/raspisnye-vazy-vostoka.webp",
+    "steps": []
+  },
+  {
+    "id": "svetyashchiesya-zelya",
+    "name": "Светящиеся зелья",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/svetyashchiesya-zelya.webp",
+    "steps": []
+  },
+  {
+    "id": "sladkaya-fantaziya",
+    "name": "Сладкая фантазия",
+    "category": "Еда и десерты",
+    "cover": "images/covers/sladkaya-fantaziya.webp",
+    "steps": []
+  },
+  {
+    "id": "sladkoe-chaepitie",
+    "name": "Сладкое чаепитие",
+    "category": "Еда и десерты",
+    "cover": "images/covers/sladkoe-chaepitie.webp",
+    "steps": []
+  },
+  {
+    "id": "slivochnye-skvish-deserty",
+    "name": "Сливочные сквиш-десерты",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/slivochnye-skvish-deserty.webp",
+    "steps": []
+  },
+  {
+    "id": "snezhnye-istorii",
+    "name": "Снежные истории",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/snezhnye-istorii.webp",
+    "steps": []
+  },
+  {
+    "id": "tayny-zelevareniya",
+    "name": "Тайны зельеварения",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/tayny-zelevareniya.webp",
+    "steps": []
+  },
+  {
+    "id": "farforovaya-lavka",
+    "name": "Фарфоровая лавка",
+    "category": "Творческие мастерские",
+    "cover": "images/covers/farforovaya-lavka.webp",
+    "steps": []
+  },
+  {
+    "id": "fruktovyy-led",
+    "name": "Фруктовый лед",
+    "category": "Еда и десерты",
+    "cover": "images/covers/fruktovyy-led.webp",
+    "steps": []
+  },
+  {
+    "id": "fruktovyy-miks",
+    "name": "Фруктовый микс",
+    "category": "Еда и десерты",
+    "cover": "images/covers/fruktovyy-miks.webp",
+    "steps": []
+  },
+  {
+    "id": "fudkort-na-kolesah",
+    "name": "Фудкорт на колесах",
+    "category": "Уличные лавки",
+    "cover": "images/covers/fudkort-na-kolesah.webp",
+    "steps": []
+  },
+  {
+    "id": "tsvetochnaya-magiya",
+    "name": "Цветочная магия",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/tsvetochnaya-magiya.webp",
+    "steps": []
+  },
+  {
+    "id": "shipuchaya-zelevarnya",
+    "name": "Шипучая зельеварня",
+    "category": "Чародейка и волшебство",
+    "cover": "images/covers/shipuchaya-zelevarnya.webp",
+    "steps": []
+  },
+  {
+    "id": "yunyy-konditer",
+    "name": "Юный кондитер",
+    "category": "Еда и десерты",
+    "cover": "images/covers/yunyy-konditer.webp",
+    "steps": []
+  },
+  {
+    "id": "yantarnaya-magiya",
+    "name": "Янтарная магия",
+    "category": "Природа и чудеса",
+    "cover": "images/covers/yantarnaya-magiya.webp",
+    "steps": []
   }
 ];
